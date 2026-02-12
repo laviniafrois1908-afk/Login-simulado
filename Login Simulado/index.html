@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Simulado</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <h1>🔐 Login Simulado</h1>
+    <p>Cadastro e autenticação local usando localStorage (projeto educacional).</p>
+  </header>
+
+  <main class="container">
+
+    <!-- HOME (quando logado) -->
+    <section id="home" class="card hidden">
+      <h2>Bem-vinda 👋</h2>
+      <p class="muted">Você está logada como:</p>
+      <div class="pill" id="who"></div>
+
+      <div class="row">
+        <button id="logoutBtn" class="btn danger">Sair</button>
+      </div>
+    </section>
+
+    <!-- LOGIN -->
+    <section id="login" class="card">
+      <h2>Entrar</h2>
+
+      <form id="loginForm" class="form">
+        <label>
+          Email
+          <input id="loginEmail" type="email" placeholder="seuemail@email.com" required />
+        </label>
+
+        <label>
+          Senha
+          <input id="loginPass" type="password" placeholder="********" required />
+        </label>
+
+        <button class="btn" type="submit">Entrar</button>
+      </form>
+
+      <div class="row between">
+        <button id="toRegister" class="linkBtn">Criar conta</button>
+        <button id="forgotBtn" class="linkBtn">Esqueci a senha</button>
+      </div>
+
+      <p id="loginMsg" class="msg"></p>
+    </section>
+
+    <!-- CADASTRO -->
+    <section id="register" class="card hidden">
+      <h2>Criar conta</h2>
+
+      <form id="registerForm" class="form">
+        <label>
+          Nome
+          <input id="regName" type="text" placeholder="Seu nome" required maxlength="40"/>
+        </label>
+
+        <label>
+          Email
+          <input id="regEmail" type="email" placeholder="seuemail@email.com" required />
+        </label>
+
+        <label>
+          Senha
+          <input id="regPass" type="password" placeholder="mínimo 6 caracteres" required minlength="6"/>
+        </label>
+
+        <button class="btn" type="submit">Cadastrar</button>
+      </form>
+
+      <div class="row">
+        <button id="toLogin" class="btn ghost">Voltar</button>
+      </div>
+
+      <p id="regMsg" class="msg"></p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
